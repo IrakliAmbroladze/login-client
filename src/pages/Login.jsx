@@ -56,12 +56,7 @@ export default function Login() {
   return (
     <div className="auth-page">
       <div className="auth-card">
-        <div className="auth-logo">
-          <div className="auth-logo-icon">✦</div>
-          <span className="auth-logo-text">Authify</span>
-        </div>
-
-        <h1 className="auth-heading">Welcome back</h1>
+        <h1 className="auth-heading">Welcome</h1>
         <p className="auth-subtext">
           Enter your credentials to access your account.
         </p>

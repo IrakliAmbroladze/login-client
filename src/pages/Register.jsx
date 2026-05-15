@@ -86,11 +86,6 @@ export default function Register() {
   return (
     <div className="auth-page">
       <div className="auth-card">
-        <div className="auth-logo">
-          <div className="auth-logo-icon">✦</div>
-          <span className="auth-logo-text">Authify</span>
-        </div>
-
         <h1 className="auth-heading">Create your account</h1>
         <p className="auth-subtext">Join us today — it only takes a minute.</p>
 

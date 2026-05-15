@@ -25,7 +25,7 @@ export default function Dashboard() {
   return (
     <div className="dashboard-page">
       <header className="dashboard-header">
-        <div className="dashboard-logo">✦ Authify</div>
+        <div className="dashboard-logo">EduCity</div>
         <div style={{ display: "flex", alignItems: "center", gap: "1rem" }}>
           <div className="avatar" aria-label={`Avatar for ${user?.username}`}>
             {initials}
@@ -37,7 +37,7 @@ export default function Dashboard() {
       </header>
 
       <section className="dashboard-hero">
-        <h1>Hey, {user?.username} 👋</h1>
+        <h1>👋 Hey, {user?.username}</h1>
         <p>You're successfully authenticated. Here's your profile overview.</p>
       </section>
 
